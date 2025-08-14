@@ -1,0 +1,12 @@
+### 查询所有分类
+GET http://localhost:8080//closetcube/categories/get-all-categories
+Accept: application/json
+
+###
+
+POST http://localhost:8080/categories
+Content-Type: application/json
+
+{
+  "name": "夏季服装"
+}
